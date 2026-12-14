@@ -1,0 +1,12 @@
+use_default_settings: true
+
+server:
+  limiter: false
+  image_proxy: false
+
+search:
+  safe_search: 0
+  # chat.py が使う JSON API を有効にする
+  formats:
+    - html
+    - json

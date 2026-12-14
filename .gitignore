@@ -1,0 +1,15 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+
+# never commit secrets
+.env
+.env.*
+*.key

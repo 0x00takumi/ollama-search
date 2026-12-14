@@ -1,0 +1,12 @@
+services:
+  searxng:
+    image: docker.io/searxng/searxng:latest
+    container_name: searxng
+    restart: unless-stopped
+    ports:
+      # このマシンからのみ接続できるようにする
+      - "127.0.0.1:8888:8080"
+    environment:
+      SEARXNG_SECRET: ${SEARXNG_SECRET:?先に export SEARXNG_SECRET=$(openssl rand -hex 32) を実行してください}
+    volumes:
+      - ./searxng/settings.yml:/etc/searxng/settings.yml:ro
